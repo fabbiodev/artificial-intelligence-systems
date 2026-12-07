@@ -1,0 +1,26 @@
+{
+  "config": {
+    "steps": 3000,
+    "batch_size": 64,
+    "sequence_length": 128,
+    "eval_every": 100,
+    "seed": 42,
+    "device": "cuda",
+    "generate": false,
+    "prompt": "ROMEO:\n",
+    "length": 1000,
+    "temperature": 0.8
+  },
+  "best_step": 2900,
+  "best_val_loss": 1.4528573393821715,
+  "test": {
+    "loss": 1.6543577909469604,
+    "perplexity": 5.229720269791824
+  },
+  "characters": {
+    "train": 892315,
+    "validation": 111539,
+    "test": 111540
+  },
+  "seconds": 54.96899999998277
+}

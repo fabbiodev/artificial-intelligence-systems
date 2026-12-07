@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "loss": 0.029890142822265625,
+    "accuracy": 0.9909999966621399
+  },
+  "augmentation": {
+    "loss": 0.021055375671386718,
+    "accuracy": 0.9926999807357788
+  },
+  "accuracy_gain_percentage_points": 0.1699984073638916,
+  "improved": true
+}

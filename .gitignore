@@ -1,0 +1,10 @@
+/.venv/
+/.cache/
+/tmp/
+/data/
+__pycache__/
+*.pyc
+.coverage
+htmlcov/
+~$*
+*.log

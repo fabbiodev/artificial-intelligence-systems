@@ -1,0 +1,24 @@
+{
+  "config": {
+    "epochs": 30,
+    "batch_size": 256,
+    "max_train": 0,
+    "seed": 42,
+    "device": "cuda",
+    "learning_rate": 0.001,
+    "architecture": "DigitCNN-16-32-64",
+    "split_sha256": "3c76cfa6314d73a15b619598d4132b214b20e02db7ba7ad91bf7a1aa8db87612",
+    "scheduler": "cosine-0.001-to-0.0001",
+    "augmentation": true,
+    "train_count": 55000,
+    "val_count": 5000
+  },
+  "best_epoch": 24,
+  "best_val_accuracy": 0.9929999709129333,
+  "test": {
+    "loss": 0.021055375671386718,
+    "accuracy": 0.9926999807357788
+  },
+  "test_count": 10000,
+  "seconds": 18.219000000011874
+}
